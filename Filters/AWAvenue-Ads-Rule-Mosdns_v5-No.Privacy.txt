@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule (No.Privacy)
 #--------------------------------------
-#Total lines: 768
+#Total lines: 783
 #Version: 1.8.0-release
-#Update time: 2026-12-26 14:43:03 UTC+8
-#Update content: 新增拦截领页、旺脉、优量汇、Sigmob、泛为等广告SDK请求域名#225，感谢@lidecpu
+#Update time: 2026-12-29 02:52:01 UTC+8
+#Update content: 新增拦截京x、淘x广告监测与隐私上报域名
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -100,7 +100,6 @@ full:ads.adfunlink.com
 full:ads.auctions.yahoo.com
 full:ads.cup.com.cn
 full:ads.finance.yahoo.com
-full:ads.google.cn
 full:ads.huan.tv
 full:ads.huantest.com
 full:ads.icloseli.cn
@@ -129,7 +128,6 @@ full:adse.test.ximalaya.com
 full:adse.wsa.ximalaya.com
 full:adse.ximalaya.com
 full:adsebs.ximalaya.com
-full:adsense.google.cn
 full:adserver.unityads.unity3d.com
 full:adservice.google.com
 full:adservice.sigmob.cn
@@ -202,6 +200,7 @@ full:analytics.adjust.cn
 full:analytics.oceanengine.com
 full:analytics.rayjump.com
 full:analytics.tiktok.com
+full:analytics.us.tiktok.com
 full:andrqd.play.aiseet.atianqi.com
 full:ap.dongdianqiu.com
 full:ap.dongqiudi.com
@@ -249,16 +248,18 @@ full:bdapi-ads.realmemobile.com
 full:bdapi-in-ads.realmemobile.com
 full:bdapi.ads.oppomobile.com
 full:bdcdncnc.inter.71edge.com
+full:bdlog.tanx.com
 full:beizi.biz
 full:bgg.baidu.com
 full:bianxian.com
 full:bid.shanghailingye.cn
-full:biz.weibo.com
 full:bj-td-menta-01-callback.advlion.com
 full:bj.ad.track.66mobi.com
 full:boost-cmp.hismarttv.com
 full:bootpreload.uve.weibo.com
+full:bootrealtime.uve.weibo.com
 full:brandadsstatic.vivo.com.cn
+full:brandvideo.biz.weibo.com
 full:browsercfg-drcn.cloud.dbankcloud.cn
 full:bsrv.qq.com
 full:business-api.tiktok.com
@@ -286,6 +287,7 @@ full:cdn.iads.unitychina.cn
 full:cdn.liftoff-creatives.io
 full:cfg.imtt.qq.com
 full:chat1.jd.com
+full:cheka.biz.weibo.com
 full:chiq-cloud.com
 full:ck.ads.oppomobile.com
 full:click.chinaliftoff.io
@@ -344,7 +346,6 @@ full:g.dtv.cn.miaozhen.com
 full:g.fancyapi.com
 full:g2.ganjing.world
 full:game.loveota.com
-full:gemini.yahoo.com
 full:getui.cn
 full:ggx.cmvideo.cn
 full:ggx01.miguvideo.com
@@ -395,6 +396,7 @@ full:iadmusicmat.music.126.net
 full:iadsdk.apple.com
 full:ifs.tanx.com
 full:ii.gdt.qq.com
+full:im-x.jd.com
 full:image-ad.sm.cn
 full:image.hpplay.cn
 full:images.outbrainimg.com
@@ -416,6 +418,7 @@ full:jp.ad.gameley.com
 full:jpush.cn
 full:jpush.html5.qq.com
 full:jpush.io
+full:kadmimage.biz.weibo.com
 full:kde.qq.com
 full:kepler.jd.com
 full:kl.67it.com
@@ -531,6 +534,8 @@ full:pkoplink.com
 full:pms.mb.qq.com
 full:policy.video.ptqy.gitv.tv
 full:pos.baidu.com
+full:preload-click.uve.weibo.com
+full:preload-impression.uve.weibo.com
 full:prod-mediate-events.applovin.com
 full:prom-sdkv2.jysper.net
 full:promotion-partner.kuaishou.com
@@ -583,9 +588,12 @@ full:sdk.hzzfcm.com
 full:sdk.markmedia.com.cn
 full:sdk.mobads.adwangmai.com
 full:sdk.zhangyuyidong.cn
+full:sdkaction.biz.weibo.com
 full:sdkapi.cloooud.com
 full:sdkapp.uve.weibo.com
 full:sdkauth.hpplay.cn
+full:sdkclick.biz.weibo.com
+full:sdkclick.uve.weibo.com
 full:sdkconf.avlyun.com
 full:sdkconfig.ad.intl.xiaomi.com
 full:sdkconfig.ad.xiaomi.com
@@ -593,6 +601,7 @@ full:sdkconfig.play.aiseet.atianqi.com
 full:sdkconfig.video.qq.com
 full:sdkg.fancyapi.com
 full:sdklog.zhangyuyidong.cn
+full:sdkmonitor.biz.weibo.com
 full:sdkoptedge.chinanetcenter.com
 full:sdkreport.e.qq.com
 full:sdktmp.hubcloud.com.cn
@@ -602,11 +611,13 @@ full:search3-search.ixigua.com
 full:search5-search-hl.ixigua.com
 full:search5-search.ixigua.com
 full:securepubads.g.doubleclick.net
+full:seeds-sina.xycdn.com
 full:service.changhong.upgrade2.huan.tv
 full:service.vmos.cn
 full:sf16-static.i18n-pglstatp.com
 full:sf3-fe-tos.pglstatp-toutiao.com
 full:sf6-fe-tos.pglstatp-toutiao.com
+full:sh.jd.com
 full:sigmob.com
 full:skdisplay.jd.com
 full:sl.hpplay.cn
@@ -624,6 +635,7 @@ full:statichf.shihuocdn.cn
 full:statics.woozooo.com
 full:stg-data.ads.heytapmobi.com
 full:stun.hitv.com
+full:sugar.zhihu.com
 full:supply.inmobicdn.net
 full:sv-video.play.aiseet.atianqi.com
 full:syh-imp.cdnjtzy.com
@@ -720,11 +732,14 @@ full:vipauth.hpplay.cn
 full:vipgslb.hpplay.cn
 full:vlive.qqvideo.tc.qq.com
 full:volc.bj.ad.track.66mobi.com
+full:vs.biz.weibo.com
 full:vungle.com
 full:w.l.qq.com
 full:w1.askwai.com
 full:w1.gskwai.com
 full:w1.kskwai.com
+full:wbapp.mobile.sina.cn
+full:wbapp.uve.weibo.com
 full:wcp.taobao.com
 full:weather-community-drcn.weather.dbankcloud.cn
 full:webview.unityads.unity3d.com

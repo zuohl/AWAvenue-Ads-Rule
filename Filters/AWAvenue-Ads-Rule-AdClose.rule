@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule
 #--------------------------------------
-#Total lines: 995
+#Total lines: 1013
 #Version: 1.8.0-release
-#Update time: 2026-12-26 14:43:03 UTC+8
-#Update content: 新增拦截领页、旺脉、优量汇、Sigmob、泛为等广告SDK请求域名#225，感谢@lidecpu
+#Update time: 2026-12-29 02:52:01 UTC+8
+#Update content: 新增拦截京x、淘x广告监测与隐私上报域名
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -112,7 +112,6 @@ domain, ads.adfunlink.com
 domain, ads.auctions.yahoo.com
 domain, ads.cup.com.cn
 domain, ads.finance.yahoo.com
-domain, ads.google.cn
 domain, ads.huan.tv
 domain, ads.huantest.com
 domain, ads.icloseli.cn
@@ -141,7 +140,6 @@ domain, adse.test.ximalaya.com
 domain, adse.wsa.ximalaya.com
 domain, adse.ximalaya.com
 domain, adsebs.ximalaya.com
-domain, adsense.google.cn
 domain, adserver.unityads.unity3d.com
 domain, adservice.google.com
 domain, adservice.sigmob.cn
@@ -219,6 +217,7 @@ domain, analysis.chatglm.cn
 domain, analysis.yozocloud.cn
 domain, analytics-api.samsunghealthcn.com
 domain, analytics.adjust.cn
+domain, analytics.map.qq.com
 domain, analytics.oceanengine.com
 domain, analytics.pinterest.com
 domain, analytics.pointdrive.linkedin.com
@@ -226,6 +225,7 @@ domain, analytics.query.yahoo.com
 domain, analytics.rayjump.com
 domain, analytics.s3.amazonaws.com
 domain, analytics.tiktok.com
+domain, analytics.us.tiktok.com
 domain, analytics.woozooo.com
 domain, analyticsengine.s3.amazonaws.com
 domain, analyze.lemurbrowser.com
@@ -288,6 +288,7 @@ domain, bdapi-ads.realmemobile.com
 domain, bdapi-in-ads.realmemobile.com
 domain, bdapi.ads.oppomobile.com
 domain, bdcdncnc.inter.71edge.com
+domain, bdlog.tanx.com
 domain, beacon-api.aliyuncs.com
 domain, beacon.qq.com
 domain, beaconcdn.qq.com
@@ -297,13 +298,14 @@ domain, bes-mtj.baidu.com
 domain, bgg.baidu.com
 domain, bianxian.com
 domain, bid.shanghailingye.cn
-domain, biz.weibo.com
 domain, bj-td-menta-01-callback.advlion.com
 domain, bj.ad.track.66mobi.com
 domain, books-analytics-events.apple.com
 domain, boost-cmp.hismarttv.com
 domain, bootpreload.uve.weibo.com
+domain, bootrealtime.uve.weibo.com
 domain, brandadsstatic.vivo.com.cn
+domain, brandvideo.biz.weibo.com
 domain, browser.events.data.msn.cn
 domain, browser.events.data.msn.com
 domain, browsercfg-drcn.cloud.dbankcloud.cn
@@ -335,6 +337,7 @@ domain, cdn.liftoff-creatives.io
 domain, cdn.ynuf.aliapp.org
 domain, cfg.imtt.qq.com
 domain, chat1.jd.com
+domain, cheka.biz.weibo.com
 domain, chiq-cloud.com
 domain, ck.ads.oppomobile.com
 domain, click.chinaliftoff.io
@@ -409,6 +412,7 @@ domain, events-drcn.op.dbankcloud.cn
 domain, events.reddit.com
 domain, events.redditmedia.com
 domain, eventv1.leidong.rayenergytech.com
+domain, ex.m.jd.com
 domain, fancyapi.com
 domain, fclog.baidu.com
 domain, feed-image.baidu.com
@@ -426,7 +430,6 @@ domain, g.fancyapi.com
 domain, g2.ganjing.world
 domain, game.loveota.com
 domain, gdfp.gifshow.com
-domain, gemini.yahoo.com
 domain, geo.yahoo.com
 domain, getui.cn
 domain, ggx.cmvideo.cn
@@ -488,6 +491,7 @@ domain, iadsdk.apple.com
 domain, ifacelog.iqiyi.com
 domain, ifs.tanx.com
 domain, ii.gdt.qq.com
+domain, im-x.jd.com
 domain, image-ad.sm.cn
 domain, image.hpplay.cn
 domain, images.outbrainimg.com
@@ -517,6 +521,7 @@ domain, jpush.cn
 domain, jpush.html5.qq.com
 domain, jpush.io
 domain, jswebcollects.kugou.com
+domain, kadmimage.biz.weibo.com
 domain, kde.qq.com
 domain, kepler.jd.com
 domain, kl.67it.com
@@ -703,6 +708,8 @@ domain, plbslog.umeng.com
 domain, pms.mb.qq.com
 domain, policy.video.ptqy.gitv.tv
 domain, pos.baidu.com
+domain, preload-click.uve.weibo.com
+domain, preload-impression.uve.weibo.com
 domain, prod-mediate-events.applovin.com
 domain, prom-sdkv2.jysper.net
 domain, promotion-partner.kuaishou.com
@@ -765,9 +772,12 @@ domain, sdk.hzzfcm.com
 domain, sdk.markmedia.com.cn
 domain, sdk.mobads.adwangmai.com
 domain, sdk.zhangyuyidong.cn
+domain, sdkaction.biz.weibo.com
 domain, sdkapi.cloooud.com
 domain, sdkapp.uve.weibo.com
 domain, sdkauth.hpplay.cn
+domain, sdkclick.biz.weibo.com
+domain, sdkclick.uve.weibo.com
 domain, sdkconf.avlyun.com
 domain, sdkconfig.ad.intl.xiaomi.com
 domain, sdkconfig.ad.xiaomi.com
@@ -775,6 +785,7 @@ domain, sdkconfig.play.aiseet.atianqi.com
 domain, sdkconfig.video.qq.com
 domain, sdkg.fancyapi.com
 domain, sdklog.zhangyuyidong.cn
+domain, sdkmonitor.biz.weibo.com
 domain, sdkoptedge.chinanetcenter.com
 domain, sdkreport.e.qq.com
 domain, sdktmp.hubcloud.com.cn
@@ -785,6 +796,7 @@ domain, search5-search-hl.ixigua.com
 domain, search5-search.ixigua.com
 domain, securemetrics.apple.com
 domain, securepubads.g.doubleclick.net
+domain, seeds-sina.xycdn.com
 domain, sensors-log.dongqiudi.com
 domain, sentry.music.163.com
 domain, service.changhong.upgrade2.huan.tv
@@ -792,6 +804,7 @@ domain, service.vmos.cn
 domain, sf16-static.i18n-pglstatp.com
 domain, sf3-fe-tos.pglstatp-toutiao.com
 domain, sf6-fe-tos.pglstatp-toutiao.com
+domain, sh.jd.com
 domain, shihuo-new.log.shihuocdn.cn
 domain, shihuo.log.shihuocdn.cn
 domain, shouji.sogou.com
@@ -820,6 +833,7 @@ domain, statsigapi.net
 domain, stg-data.ads.heytapmobi.com
 domain, stun.hitv.com
 domain, success.ctobsnssdk.com
+domain, sugar.zhihu.com
 domain, supply.inmobicdn.net
 domain, sv-video.play.aiseet.atianqi.com
 domain, syh-imp.cdnjtzy.com
@@ -873,6 +887,7 @@ domain, tnc3-bjlgy.snssdk.com
 domain, tnc3-bjlgy.toutiaoapi.com
 domain, tobapplog.ctobsnssdk.com
 domain, toblog.ctobsnssdk.com
+domain, toblog.volceapplog.com
 domain, tpa-hcdn.iqiyi.com
 domain, tpc.googlesyndication-cn.com
 domain, tpc.googlesyndication.com
@@ -952,6 +967,7 @@ domain, virusinfo-cloudscan-cn.heytapmobi.com
 domain, vlion.cn
 domain, vlive.qqvideo.tc.qq.com
 domain, volc.bj.ad.track.66mobi.com
+domain, vs.biz.weibo.com
 domain, vungle.com
 domain, w.l.qq.com
 domain, w1.askwai.com
@@ -959,6 +975,8 @@ domain, w1.gskwai.com
 domain, w1.kskwai.com
 domain, watson.microsoft.com
 domain, watson.telemetry.microsoft.com
+domain, wbapp.mobile.sina.cn
+domain, wbapp.uve.weibo.com
 domain, wcp.taobao.com
 domain, weather-analytics-events.apple.com
 domain, weather-community-drcn.weather.dbankcloud.cn

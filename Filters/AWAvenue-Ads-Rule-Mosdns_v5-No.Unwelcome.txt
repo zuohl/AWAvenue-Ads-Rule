@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule (No.Unwelcome)
 #--------------------------------------
-#Total lines: 903
+#Total lines: 920
 #Version: 1.8.0-release
-#Update time: 2026-12-26 14:43:03 UTC+8
-#Update content: 新增拦截领页、旺脉、优量汇、Sigmob、泛为等广告SDK请求域名#225，感谢@lidecpu
+#Update time: 2026-12-29 02:52:01 UTC+8
+#Update content: 新增拦截京x、淘x广告监测与隐私上报域名
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -104,7 +104,6 @@ full:ads.adfunlink.com
 full:ads.auctions.yahoo.com
 full:ads.cup.com.cn
 full:ads.finance.yahoo.com
-full:ads.google.cn
 full:ads.huan.tv
 full:ads.huantest.com
 full:ads.icloseli.cn
@@ -133,7 +132,6 @@ full:adse.test.ximalaya.com
 full:adse.wsa.ximalaya.com
 full:adse.ximalaya.com
 full:adsebs.ximalaya.com
-full:adsense.google.cn
 full:adserver.unityads.unity3d.com
 full:adservice.google.com
 full:adservice.sigmob.cn
@@ -207,6 +205,7 @@ full:analysis.chatglm.cn
 full:analysis.yozocloud.cn
 full:analytics-api.samsunghealthcn.com
 full:analytics.adjust.cn
+full:analytics.map.qq.com
 full:analytics.oceanengine.com
 full:analytics.pinterest.com
 full:analytics.pointdrive.linkedin.com
@@ -214,6 +213,7 @@ full:analytics.query.yahoo.com
 full:analytics.rayjump.com
 full:analytics.s3.amazonaws.com
 full:analytics.tiktok.com
+full:analytics.us.tiktok.com
 full:analytics.woozooo.com
 full:analyticsengine.s3.amazonaws.com
 full:analyze.lemurbrowser.com
@@ -270,6 +270,7 @@ full:bdad.123pan.cn
 full:bdapi-ads.realmemobile.com
 full:bdapi-in-ads.realmemobile.com
 full:bdapi.ads.oppomobile.com
+full:bdlog.tanx.com
 full:beacon-api.aliyuncs.com
 full:beacon.qq.com
 full:beaconcdn.qq.com
@@ -279,13 +280,14 @@ full:bes-mtj.baidu.com
 full:bgg.baidu.com
 full:bianxian.com
 full:bid.shanghailingye.cn
-full:biz.weibo.com
 full:bj-td-menta-01-callback.advlion.com
 full:bj.ad.track.66mobi.com
 full:books-analytics-events.apple.com
 full:boost-cmp.hismarttv.com
 full:bootpreload.uve.weibo.com
+full:bootrealtime.uve.weibo.com
 full:brandadsstatic.vivo.com.cn
+full:brandvideo.biz.weibo.com
 full:browser.events.data.msn.cn
 full:browser.events.data.msn.com
 full:bsrv.qq.com
@@ -313,6 +315,7 @@ full:cdn.hpplay.com.cn
 full:cdn.iads.unitychina.cn
 full:cdn.liftoff-creatives.io
 full:cdn.ynuf.aliapp.org
+full:cheka.biz.weibo.com
 full:chiq-cloud.com
 full:ck.ads.oppomobile.com
 full:click.chinaliftoff.io
@@ -380,6 +383,7 @@ full:events-drcn.op.dbankcloud.cn
 full:events.reddit.com
 full:events.redditmedia.com
 full:eventv1.leidong.rayenergytech.com
+full:ex.m.jd.com
 full:fancyapi.com
 full:fclog.baidu.com
 full:feed-image.baidu.com
@@ -396,7 +400,6 @@ full:g.dtv.cn.miaozhen.com
 full:g.fancyapi.com
 full:g2.ganjing.world
 full:gdfp.gifshow.com
-full:gemini.yahoo.com
 full:geo.yahoo.com
 full:ggx.cmvideo.cn
 full:ggx01.miguvideo.com
@@ -447,6 +450,7 @@ full:iadsdk.apple.com
 full:ifacelog.iqiyi.com
 full:ifs.tanx.com
 full:ii.gdt.qq.com
+full:im-x.jd.com
 full:image-ad.sm.cn
 full:image.hpplay.cn
 full:images.outbrainimg.com
@@ -471,6 +475,7 @@ full:iyfbodn.com
 full:janapi.jd.com
 full:jp.ad.gameley.com
 full:jswebcollects.kugou.com
+full:kadmimage.biz.weibo.com
 full:kde.qq.com
 full:kepler.jd.com
 full:kl.67it.com
@@ -639,6 +644,8 @@ full:pl.cp31.ott.cibntv.net
 full:plbslog.umeng.com
 full:pms.mb.qq.com
 full:pos.baidu.com
+full:preload-click.uve.weibo.com
+full:preload-impression.uve.weibo.com
 full:prod-mediate-events.applovin.com
 full:prom-sdkv2.jysper.net
 full:promotion-partner.kuaishou.com
@@ -696,15 +703,19 @@ full:sdk.hzzfcm.com
 full:sdk.markmedia.com.cn
 full:sdk.mobads.adwangmai.com
 full:sdk.zhangyuyidong.cn
+full:sdkaction.biz.weibo.com
 full:sdkapi.cloooud.com
 full:sdkapp.uve.weibo.com
 full:sdkauth.hpplay.cn
+full:sdkclick.biz.weibo.com
+full:sdkclick.uve.weibo.com
 full:sdkconfig.ad.intl.xiaomi.com
 full:sdkconfig.ad.xiaomi.com
 full:sdkconfig.play.aiseet.atianqi.com
 full:sdkconfig.video.qq.com
 full:sdkg.fancyapi.com
 full:sdklog.zhangyuyidong.cn
+full:sdkmonitor.biz.weibo.com
 full:sdkreport.e.qq.com
 full:sdktmp.hubcloud.com.cn
 full:sdownload.stargame.com
@@ -720,6 +731,7 @@ full:service.vmos.cn
 full:sf16-static.i18n-pglstatp.com
 full:sf3-fe-tos.pglstatp-toutiao.com
 full:sf6-fe-tos.pglstatp-toutiao.com
+full:sh.jd.com
 full:shihuo-new.log.shihuocdn.cn
 full:shihuo.log.shihuocdn.cn
 full:shouji.sogou.com
@@ -745,6 +757,7 @@ full:stats.wp.com
 full:statsigapi.net
 full:stg-data.ads.heytapmobi.com
 full:success.ctobsnssdk.com
+full:sugar.zhihu.com
 full:supply.inmobicdn.net
 full:sv-video.play.aiseet.atianqi.com
 full:syh-imp.cdnjtzy.com
@@ -782,6 +795,7 @@ full:tmead.y.qq.com
 full:tmeadcomm.y.qq.com
 full:tobapplog.ctobsnssdk.com
 full:toblog.ctobsnssdk.com
+full:toblog.volceapplog.com
 full:tpc.googlesyndication-cn.com
 full:tpc.googlesyndication.com
 full:tr-asia.adsmoloco.com
@@ -850,10 +864,13 @@ full:vipgslb.hpplay.cn
 full:virusinfo-cloudscan-cn.heytapmobi.com
 full:vlive.qqvideo.tc.qq.com
 full:volc.bj.ad.track.66mobi.com
+full:vs.biz.weibo.com
 full:vungle.com
 full:w.l.qq.com
 full:watson.microsoft.com
 full:watson.telemetry.microsoft.com
+full:wbapp.mobile.sina.cn
+full:wbapp.uve.weibo.com
 full:wcp.taobao.com
 full:weather-analytics-events.apple.com
 full:weather-community-drcn.weather.dbankcloud.cn

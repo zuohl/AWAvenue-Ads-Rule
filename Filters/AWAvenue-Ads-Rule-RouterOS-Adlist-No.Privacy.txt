@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule (No.Privacy)
 #--------------------------------------
-#Total lines: 1518
+#Total lines: 1548
 #Version: 1.8.0-release
-#Update time: 2026-12-26 14:43:03 UTC+8
-#Update content: 新增拦截领页、旺脉、优量汇、Sigmob、泛为等广告SDK请求域名#225，感谢@lidecpu
+#Update time: 2026-12-29 02:52:01 UTC+8
+#Update content: 新增拦截京x、淘x广告监测与隐私上报域名
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -201,8 +201,6 @@
 :: ads.cup.com.cn
 0.0.0.0 ads.finance.yahoo.com
 :: ads.finance.yahoo.com
-0.0.0.0 ads.google.cn
-:: ads.google.cn
 0.0.0.0 ads.huan.tv
 :: ads.huan.tv
 0.0.0.0 ads.huantest.com
@@ -259,8 +257,6 @@
 :: adse.ximalaya.com
 0.0.0.0 adsebs.ximalaya.com
 :: adsebs.ximalaya.com
-0.0.0.0 adsense.google.cn
-:: adsense.google.cn
 0.0.0.0 adserver.unityads.unity3d.com
 :: adserver.unityads.unity3d.com
 0.0.0.0 adservice.google.com
@@ -407,6 +403,8 @@
 :: analytics.rayjump.com
 0.0.0.0 analytics.tiktok.com
 :: analytics.tiktok.com
+0.0.0.0 analytics.us.tiktok.com
+:: analytics.us.tiktok.com
 0.0.0.0 andrqd.play.aiseet.atianqi.com
 :: andrqd.play.aiseet.atianqi.com
 0.0.0.0 ap.dongdianqiu.com
@@ -501,6 +499,8 @@
 :: bdapi.ads.oppomobile.com
 0.0.0.0 bdcdncnc.inter.71edge.com
 :: bdcdncnc.inter.71edge.com
+0.0.0.0 bdlog.tanx.com
+:: bdlog.tanx.com
 0.0.0.0 beizi.biz
 :: beizi.biz
 0.0.0.0 bgg.baidu.com
@@ -509,8 +509,6 @@
 :: bianxian.com
 0.0.0.0 bid.shanghailingye.cn
 :: bid.shanghailingye.cn
-0.0.0.0 biz.weibo.com
-:: biz.weibo.com
 0.0.0.0 bj-td-menta-01-callback.advlion.com
 :: bj-td-menta-01-callback.advlion.com
 0.0.0.0 bj.ad.track.66mobi.com
@@ -519,8 +517,12 @@
 :: boost-cmp.hismarttv.com
 0.0.0.0 bootpreload.uve.weibo.com
 :: bootpreload.uve.weibo.com
+0.0.0.0 bootrealtime.uve.weibo.com
+:: bootrealtime.uve.weibo.com
 0.0.0.0 brandadsstatic.vivo.com.cn
 :: brandadsstatic.vivo.com.cn
+0.0.0.0 brandvideo.biz.weibo.com
+:: brandvideo.biz.weibo.com
 0.0.0.0 browsercfg-drcn.cloud.dbankcloud.cn
 :: browsercfg-drcn.cloud.dbankcloud.cn
 0.0.0.0 bsrv.qq.com
@@ -575,6 +577,8 @@
 :: cfg.imtt.qq.com
 0.0.0.0 chat1.jd.com
 :: chat1.jd.com
+0.0.0.0 cheka.biz.weibo.com
+:: cheka.biz.weibo.com
 0.0.0.0 chiq-cloud.com
 :: chiq-cloud.com
 0.0.0.0 ck.ads.oppomobile.com
@@ -691,8 +695,6 @@
 :: g2.ganjing.world
 0.0.0.0 game.loveota.com
 :: game.loveota.com
-0.0.0.0 gemini.yahoo.com
-:: gemini.yahoo.com
 0.0.0.0 getui.cn
 :: getui.cn
 0.0.0.0 ggx.cmvideo.cn
@@ -793,6 +795,8 @@
 :: ifs.tanx.com
 0.0.0.0 ii.gdt.qq.com
 :: ii.gdt.qq.com
+0.0.0.0 im-x.jd.com
+:: im-x.jd.com
 0.0.0.0 image-ad.sm.cn
 :: image-ad.sm.cn
 0.0.0.0 image.hpplay.cn
@@ -835,6 +839,8 @@
 :: jpush.html5.qq.com
 0.0.0.0 jpush.io
 :: jpush.io
+0.0.0.0 kadmimage.biz.weibo.com
+:: kadmimage.biz.weibo.com
 0.0.0.0 kde.qq.com
 :: kde.qq.com
 0.0.0.0 kepler.jd.com
@@ -1065,6 +1071,10 @@
 :: policy.video.ptqy.gitv.tv
 0.0.0.0 pos.baidu.com
 :: pos.baidu.com
+0.0.0.0 preload-click.uve.weibo.com
+:: preload-click.uve.weibo.com
+0.0.0.0 preload-impression.uve.weibo.com
+:: preload-impression.uve.weibo.com
 0.0.0.0 prod-mediate-events.applovin.com
 :: prod-mediate-events.applovin.com
 0.0.0.0 prom-sdkv2.jysper.net
@@ -1169,12 +1179,18 @@
 :: sdk.mobads.adwangmai.com
 0.0.0.0 sdk.zhangyuyidong.cn
 :: sdk.zhangyuyidong.cn
+0.0.0.0 sdkaction.biz.weibo.com
+:: sdkaction.biz.weibo.com
 0.0.0.0 sdkapi.cloooud.com
 :: sdkapi.cloooud.com
 0.0.0.0 sdkapp.uve.weibo.com
 :: sdkapp.uve.weibo.com
 0.0.0.0 sdkauth.hpplay.cn
 :: sdkauth.hpplay.cn
+0.0.0.0 sdkclick.biz.weibo.com
+:: sdkclick.biz.weibo.com
+0.0.0.0 sdkclick.uve.weibo.com
+:: sdkclick.uve.weibo.com
 0.0.0.0 sdkconf.avlyun.com
 :: sdkconf.avlyun.com
 0.0.0.0 sdkconfig.ad.intl.xiaomi.com
@@ -1189,6 +1205,8 @@
 :: sdkg.fancyapi.com
 0.0.0.0 sdklog.zhangyuyidong.cn
 :: sdklog.zhangyuyidong.cn
+0.0.0.0 sdkmonitor.biz.weibo.com
+:: sdkmonitor.biz.weibo.com
 0.0.0.0 sdkoptedge.chinanetcenter.com
 :: sdkoptedge.chinanetcenter.com
 0.0.0.0 sdkreport.e.qq.com
@@ -1207,6 +1225,8 @@
 :: search5-search.ixigua.com
 0.0.0.0 securepubads.g.doubleclick.net
 :: securepubads.g.doubleclick.net
+0.0.0.0 seeds-sina.xycdn.com
+:: seeds-sina.xycdn.com
 0.0.0.0 service.changhong.upgrade2.huan.tv
 :: service.changhong.upgrade2.huan.tv
 0.0.0.0 service.vmos.cn
@@ -1217,6 +1237,8 @@
 :: sf3-fe-tos.pglstatp-toutiao.com
 0.0.0.0 sf6-fe-tos.pglstatp-toutiao.com
 :: sf6-fe-tos.pglstatp-toutiao.com
+0.0.0.0 sh.jd.com
+:: sh.jd.com
 0.0.0.0 sigmob.com
 :: sigmob.com
 0.0.0.0 skdisplay.jd.com
@@ -1251,6 +1273,8 @@
 :: stg-data.ads.heytapmobi.com
 0.0.0.0 stun.hitv.com
 :: stun.hitv.com
+0.0.0.0 sugar.zhihu.com
+:: sugar.zhihu.com
 0.0.0.0 supply.inmobicdn.net
 :: supply.inmobicdn.net
 0.0.0.0 sv-video.play.aiseet.atianqi.com
@@ -1447,6 +1471,8 @@
 :: vlive.qqvideo.tc.qq.com
 0.0.0.0 volc.bj.ad.track.66mobi.com
 :: volc.bj.ad.track.66mobi.com
+0.0.0.0 vs.biz.weibo.com
+:: vs.biz.weibo.com
 0.0.0.0 vungle.com
 :: vungle.com
 0.0.0.0 w.l.qq.com
@@ -1457,6 +1483,10 @@
 :: w1.gskwai.com
 0.0.0.0 w1.kskwai.com
 :: w1.kskwai.com
+0.0.0.0 wbapp.mobile.sina.cn
+:: wbapp.mobile.sina.cn
+0.0.0.0 wbapp.uve.weibo.com
+:: wbapp.uve.weibo.com
 0.0.0.0 wcp.taobao.com
 :: wcp.taobao.com
 0.0.0.0 weather-community-drcn.weather.dbankcloud.cn

@@ -100,7 +100,6 @@ full:ads.adfunlink.com
 full:ads.auctions.yahoo.com
 full:ads.cup.com.cn
 full:ads.finance.yahoo.com
-full:ads.google.cn
 full:ads.huan.tv
 full:ads.huantest.com
 full:ads.icloseli.cn
@@ -129,7 +128,6 @@ full:adse.test.ximalaya.com
 full:adse.wsa.ximalaya.com
 full:adse.ximalaya.com
 full:adsebs.ximalaya.com
-full:adsense.google.cn
 full:adserver.unityads.unity3d.com
 full:adservice.google.com
 full:adservice.sigmob.cn
@@ -199,6 +197,7 @@ full:analytics.adjust.cn
 full:analytics.oceanengine.com
 full:analytics.rayjump.com
 full:analytics.tiktok.com
+full:analytics.us.tiktok.com
 full:andrqd.play.aiseet.atianqi.com
 full:ap.dongdianqiu.com
 full:ap.dongqiudi.com
@@ -240,16 +239,18 @@ full:bdad.123pan.cn
 full:bdapi-ads.realmemobile.com
 full:bdapi-in-ads.realmemobile.com
 full:bdapi.ads.oppomobile.com
+full:bdlog.tanx.com
 full:beizi.biz
 full:bgg.baidu.com
 full:bianxian.com
 full:bid.shanghailingye.cn
-full:biz.weibo.com
 full:bj-td-menta-01-callback.advlion.com
 full:bj.ad.track.66mobi.com
 full:boost-cmp.hismarttv.com
 full:bootpreload.uve.weibo.com
+full:bootrealtime.uve.weibo.com
 full:brandadsstatic.vivo.com.cn
+full:brandvideo.biz.weibo.com
 full:bsrv.qq.com
 full:business-api.tiktok.com
 full:c.bidtoolads.com
@@ -273,6 +274,7 @@ full:cdn.chinaliftoff-creatives.io
 full:cdn.hpplay.com.cn
 full:cdn.iads.unitychina.cn
 full:cdn.liftoff-creatives.io
+full:cheka.biz.weibo.com
 full:chiq-cloud.com
 full:ck.ads.oppomobile.com
 full:click.chinaliftoff.io
@@ -324,7 +326,6 @@ full:g.cn.miaozhen.com
 full:g.dtv.cn.miaozhen.com
 full:g.fancyapi.com
 full:g2.ganjing.world
-full:gemini.yahoo.com
 full:ggx.cmvideo.cn
 full:ggx01.miguvideo.com
 full:ggx03.miguvideo.com
@@ -364,6 +365,7 @@ full:iadmusicmat.music.126.net
 full:iadsdk.apple.com
 full:ifs.tanx.com
 full:ii.gdt.qq.com
+full:im-x.jd.com
 full:image-ad.sm.cn
 full:image.hpplay.cn
 full:images.outbrainimg.com
@@ -380,6 +382,7 @@ full:inner-hw.huazirc.com
 full:irc.qubiankeji.com
 full:iyfbodn.com
 full:jp.ad.gameley.com
+full:kadmimage.biz.weibo.com
 full:kde.qq.com
 full:kepler.jd.com
 full:kl.67it.com
@@ -477,6 +480,8 @@ full:pica-ad-api.diwodiwo.xyz
 full:pixon.ads-pixiv.net
 full:pms.mb.qq.com
 full:pos.baidu.com
+full:preload-click.uve.weibo.com
+full:preload-impression.uve.weibo.com
 full:prod-mediate-events.applovin.com
 full:prom-sdkv2.jysper.net
 full:promotion-partner.kuaishou.com
@@ -524,15 +529,19 @@ full:sdk.hzzfcm.com
 full:sdk.markmedia.com.cn
 full:sdk.mobads.adwangmai.com
 full:sdk.zhangyuyidong.cn
+full:sdkaction.biz.weibo.com
 full:sdkapi.cloooud.com
 full:sdkapp.uve.weibo.com
 full:sdkauth.hpplay.cn
+full:sdkclick.biz.weibo.com
+full:sdkclick.uve.weibo.com
 full:sdkconfig.ad.intl.xiaomi.com
 full:sdkconfig.ad.xiaomi.com
 full:sdkconfig.play.aiseet.atianqi.com
 full:sdkconfig.video.qq.com
 full:sdkg.fancyapi.com
 full:sdklog.zhangyuyidong.cn
+full:sdkmonitor.biz.weibo.com
 full:sdkreport.e.qq.com
 full:sdktmp.hubcloud.com.cn
 full:sdownload.stargame.com
@@ -545,6 +554,7 @@ full:service.vmos.cn
 full:sf16-static.i18n-pglstatp.com
 full:sf3-fe-tos.pglstatp-toutiao.com
 full:sf6-fe-tos.pglstatp-toutiao.com
+full:sh.jd.com
 full:sigmob.com
 full:skdisplay.jd.com
 full:sl.hpplay.cn
@@ -559,6 +569,7 @@ full:static.fancyapi.com
 full:statichf.shihuocdn.cn
 full:statics.woozooo.com
 full:stg-data.ads.heytapmobi.com
+full:sugar.zhihu.com
 full:supply.inmobicdn.net
 full:sv-video.play.aiseet.atianqi.com
 full:syh-imp.cdnjtzy.com
@@ -630,8 +641,11 @@ full:vipauth.hpplay.cn
 full:vipgslb.hpplay.cn
 full:vlive.qqvideo.tc.qq.com
 full:volc.bj.ad.track.66mobi.com
+full:vs.biz.weibo.com
 full:vungle.com
 full:w.l.qq.com
+full:wbapp.mobile.sina.cn
+full:wbapp.uve.weibo.com
 full:wcp.taobao.com
 full:weather-community-drcn.weather.dbankcloud.cn
 full:webview.unityads.unity3d.com
